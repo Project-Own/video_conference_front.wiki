@@ -1,0 +1,1 @@
+_This is a major project for fulfillment of Bachelor's Degree of Computer Engineering._
